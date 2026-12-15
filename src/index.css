@@ -92,7 +92,7 @@ body {
     @apply w-screen fixed top-0 left-0 z-50 flex-center bg-black min-h-[7vh];
 
     nav {
-      @apply container mx-auto flex-between px-5 2xl:px-0;
+      @apply container mx-auto flex-between px-5;
 
       img {
         @apply cursor-pointer hover:-translate-y-0.5 transition-all duration-300 ease-in-out;
@@ -113,7 +113,7 @@ body {
   }
 
   #hero {
-    @apply h-fit lg:h-[80vh] col-center mt-40 lg:mt-20 2xl:mt-[7vh];
+    @apply h-fit lg:h-[93vh] col-center mt-40 lg:mt-[7vh];
 
     div {
       @apply relative z-10 col-center lg:translate-y-16;
@@ -123,12 +123,12 @@ body {
       }
 
       img {
-        @apply container mx-auto w-2/3;
+        @apply container mx-auto w-2/3 lg:w-auto lg:max-w-[66vw] lg:max-h-[18vh];
       }
     }
 
     video {
-      @apply mx-auto lg:translate-y-5 2xl:translate-y-0;
+      @apply mx-auto lg:max-h-[50vh] lg:w-auto lg:translate-y-5 2xl:translate-y-0;
     }
 
     button {
