@@ -141,42 +141,48 @@ body {
   }
 
   #product-viewer {
-    @apply container relative min-h-[93vh] mx-auto px-5 2xl:px-0 mt-40;
+    @apply container relative h-[75svh] lg:h-[93svh] min-h-[340px] mx-auto px-5 lg:px-24 pt-4 lg:pt-8 mt-40 scroll-mt-[7vh];
 
     h2 {
-      @apply text-white font-semibold text-3xl lg:text-6xl;
+      @apply text-white font-semibold text-3xl md:text-5xl lg:text-6xl;
     }
 
     .controls {
-      @apply absolute z-50 bottom-40 lg:bottom-40 2xl:bottom-52 left-1/2 -translate-x-1/2;
+      @apply absolute z-50 bottom-6 left-1/2 -translate-x-1/2 w-max;
 
       .info {
-        @apply text-xs text-white bg-black/20 px-2 py-1 rounded-lg;
+        @apply w-fit mx-auto text-xs text-white bg-black/70 px-3 py-1 rounded-full;
       }
 
       .color-control {
-        @apply flex-between bg-neutral-800 rounded-full px-6 py-3 gap-4;
+        @apply flex-between bg-neutral-800 rounded-full h-12 px-4 gap-4;
 
-        div {
-          @apply size-7 rounded-full cursor-pointer;
+        button {
+          @apply size-6 rounded-full cursor-pointer ring-1 ring-white/30;
         }
 
         .active {
-          @apply ring-5 size-5 ring-light-100;
+          @apply ring-2 ring-white;
         }
       }
 
       .size-control {
-        @apply small-medium flex-between bg-neutral-800 rounded-full px-6 py-2.5 gap-2;
+        @apply small-medium flex-between bg-neutral-800 rounded-full h-12 px-3 gap-2;
 
-        div {
-          @apply size-8 rounded-full cursor-pointer bg-white text-black flex-center;
+        button {
+          @apply size-8 rounded-full cursor-pointer text-white flex-center;
+        }
+
+        .active {
+          @apply bg-white text-black;
         }
       }
     }
 
+    /* Transparent layer over the whole section, so the laptop passes in front of
+       the heading instead of being cut off below it. */
     #canvas {
-      @apply !w-full !h-[80vh] lg:!h-dvh relative z-40;
+      @apply !absolute inset-0 z-40;
     }
   }
 
